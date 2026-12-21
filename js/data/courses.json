@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "courses": [
+    {
+      "id": "html",
+      "title": "HTML & CSS",
+      "icon": "🌐",
+      "description": "Learn to build web pages from the first HTML element to responsive layouts.",
+      "jsonFile": "html-css.json",
+      "lessonCount": 15,
+      "assignmentQuestionCount": 150
+    },
+    {
+      "id": "python",
+      "title": "Python Programming",
+      "icon": "🐍",
+      "description": "Start programming with Python, practise problem-solving, and build small projects.",
+      "jsonFile": "python.json",
+      "lessonCount": 15,
+      "assignmentQuestionCount": 150
+    },
+    {
+      "id": "ai",
+      "title": "AI Prompt Engineering",
+      "icon": "🤖",
+      "description": "Learn how to write useful prompts, work with AI tools, and check the quality of their answers.",
+      "jsonFile": "ai-prompt-engineering.json",
+      "lessonCount": 15,
+      "assignmentQuestionCount": 150
+    },
+    {
+      "id": "wifi",
+      "title": "WiFi Auditing",
+      "icon": "📶",
+      "description": "Understand wireless networks and learn safe, permission-based WiFi security assessment.",
+      "jsonFile": "wifi-auditing.json",
+      "lessonCount": 15,
+      "assignmentQuestionCount": 150
+    }
+  ]
+}

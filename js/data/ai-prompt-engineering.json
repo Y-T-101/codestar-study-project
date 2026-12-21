@@ -1,0 +1,3033 @@
+{
+  "schemaVersion": "1.0.0",
+  "course": {
+    "id": "ai",
+    "title": "AI Prompt Engineering",
+    "icon": "🤖",
+    "description": "Learn how to write useful prompts, work with AI tools, and check the quality of their answers.",
+    "videoQuery": "AI prompt engineering beginner course",
+    "resources": [
+      "https://learnprompting.org/",
+      "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+    ]
+  },
+  "lessonCount": 15,
+  "assignmentQuestionCount": 150,
+  "lessons": [
+    {
+      "id": "ai-lesson-01",
+      "lessonNumber": 1,
+      "title": "What artificial intelligence is",
+      "description": "Understand AI at a beginner level and distinguish AI systems from ordinary software.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain what artificial intelligence is in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to what artificial intelligence is.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on what artificial intelligence is. Understand AI at a beginner level and distinguish AI systems from ordinary software. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Understanding AI",
+        "scenario": "A spam filter classifies messages, while a generative assistant can draft a new explanation. Both are software, but their tasks differ.",
+        "takeaway": "Artificial intelligence is a broad field involving computer systems that perform tasks such as recognising patterns, processing language, or making predictions. Different AI systems work in different ways; not every program is AI."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Task: Explain the difference between a rule-based calculator and an AI system that classifies messages. Give one example of each.",
+        "explanation": "Artificial intelligence is a broad field involving computer systems that perform tasks such as recognising patterns, processing language, or making predictions. Different AI systems work in different ways; not every program is AI."
+      },
+      "importantPoints": [
+        "Understand the purpose of what artificial intelligence is before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "artificial intelligence",
+          "definition": "Computer systems designed to perform tasks associated with intelligent behaviour."
+        },
+        {
+          "term": "generative AI",
+          "definition": "AI that creates new content such as text, images, or code."
+        },
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: What artificial intelligence is",
+        "instructions": "Create two prompts about what artificial intelligence is: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain what artificial intelligence is in your own words.",
+        "Why is what artificial intelligence is useful in a real situation?",
+        "What mistake should a beginner avoid when learning what artificial intelligence is?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering What artificial intelligence is beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 1: What artificial intelligence is",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l01-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain what artificial intelligence is in your own words. Include the most important idea a beginner should remember. Write a prompt about what artificial intelligence is that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to what artificial intelligence is. Create a weak prompt and a stronger revised prompt about what artificial intelligence is. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where what artificial intelligence is would be useful. Explain the connection. List two claims an AI might produce about what artificial intelligence is that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does what artificial intelligence is matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about what artificial intelligence is.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare what artificial intelligence is with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about what artificial intelligence is. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply what artificial intelligence is but gets confused. Describe the first three things you would check or clarify. Write a prompt about what artificial intelligence is that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about what artificial intelligence is. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about what artificial intelligence is. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of what artificial intelligence is. Include your steps, the result, and a short explanation. List two claims an AI might produce about what artificial intelligence is that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching what artificial intelligence is to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about what artificial intelligence is.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l01-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of what artificial intelligence is do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about what artificial intelligence is. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-02",
+      "lessonNumber": 2,
+      "title": "What generative AI can do",
+      "description": "Explore how generative tools create text, images, summaries, ideas, and code.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain what generative ai can do in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to what generative ai can do.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on what generative ai can do. Explore how generative tools create text, images, summaries, ideas, and code. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Generative AI capabilities",
+        "scenario": "A learner can ask a tool to draft a study timetable, then check whether the schedule is realistic.",
+        "takeaway": "Generative AI systems produce content based on patterns learned from training data and the current input. They can draft, summarise, transform, or brainstorm, but outputs may contain errors and require review."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Prompt: Create a 5-day beginner study plan for HTML. Include one short task per day and label it as a draft for me to review.",
+        "explanation": "Generative AI systems produce content based on patterns learned from training data and the current input. They can draft, summarise, transform, or brainstorm, but outputs may contain errors and require review."
+      },
+      "importantPoints": [
+        "Understand the purpose of what generative ai can do before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "generative AI",
+          "definition": "AI that creates new content such as text, images, or code."
+        },
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        },
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: What generative AI can do",
+        "instructions": "Create two prompts about what generative ai can do: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain what generative ai can do in your own words.",
+        "Why is what generative ai can do useful in a real situation?",
+        "What mistake should a beginner avoid when learning what generative ai can do?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering What generative AI can do beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 2: What generative AI can do",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l02-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain what generative ai can do in your own words. Include the most important idea a beginner should remember. Write a prompt about what generative ai can do that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to what generative ai can do. Create a weak prompt and a stronger revised prompt about what generative ai can do. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where what generative ai can do would be useful. Explain the connection. List two claims an AI might produce about what generative ai can do that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does what generative ai can do matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about what generative ai can do.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare what generative ai can do with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about what generative ai can do. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply what generative ai can do but gets confused. Describe the first three things you would check or clarify. Write a prompt about what generative ai can do that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about what generative ai can do. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about what generative ai can do. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of what generative ai can do. Include your steps, the result, and a short explanation. List two claims an AI might produce about what generative ai can do that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching what generative ai can do to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about what generative ai can do.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l02-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of what generative ai can do do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about what generative ai can do. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-03",
+      "lessonNumber": 3,
+      "title": "How a prompt works",
+      "description": "Understand the role of instructions, context, examples, and constraints in an AI request.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain how a prompt works in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to how a prompt works.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on how a prompt works. Understand the role of instructions, context, examples, and constraints in an AI request. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Parts of a prompt",
+        "scenario": "Instead of asking “help me,” a learner can explain the topic, their level, and the type of explanation they need.",
+        "takeaway": "A prompt is the input given to an AI system. Instructions state what to do, context explains the situation, examples show the desired pattern, and constraints define limits or requirements."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Task: Explain Python variables. Context: I am a beginner. Constraint: Use simple language and one everyday example. Format: numbered steps.",
+        "explanation": "A prompt is the input given to an AI system. Instructions state what to do, context explains the situation, examples show the desired pattern, and constraints define limits or requirements."
+      },
+      "importantPoints": [
+        "Understand the purpose of how a prompt works before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        },
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        },
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: How a prompt works",
+        "instructions": "Create two prompts about how a prompt works: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain how a prompt works in your own words.",
+        "Why is how a prompt works useful in a real situation?",
+        "What mistake should a beginner avoid when learning how a prompt works?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering How a prompt works beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 3: How a prompt works",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l03-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain how a prompt works in your own words. Include the most important idea a beginner should remember. Write a prompt about how a prompt works that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to how a prompt works. Create a weak prompt and a stronger revised prompt about how a prompt works. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where how a prompt works would be useful. Explain the connection. List two claims an AI might produce about how a prompt works that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does how a prompt works matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about how a prompt works.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare how a prompt works with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about how a prompt works. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply how a prompt works but gets confused. Describe the first three things you would check or clarify. Write a prompt about how a prompt works that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about how a prompt works. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about how a prompt works. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of how a prompt works. Include your steps, the result, and a short explanation. List two claims an AI might produce about how a prompt works that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching how a prompt works to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about how a prompt works.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l03-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of how a prompt works do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about how a prompt works. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-04",
+      "lessonNumber": 4,
+      "title": "Write clear and specific prompts",
+      "description": "Turn vague requests into clear tasks with a defined goal and expected result.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain write clear and specific prompts in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to write clear and specific prompts.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on write clear and specific prompts. Turn vague requests into clear tasks with a defined goal and expected result. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Making a request specific",
+        "scenario": "“Write a short beginner explanation of CSS padding with one code example” is more specific than “teach CSS.”",
+        "takeaway": "A useful prompt states a clear goal, audience, scope, and expected output. Vague prompts leave important decisions to the model and often produce generic responses."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Vague: “Tell me about computers.” Improve it by naming the audience, one topic, the length, and the output format.",
+        "explanation": "A useful prompt states a clear goal, audience, scope, and expected output. Vague prompts leave important decisions to the model and often produce generic responses."
+      },
+      "importantPoints": [
+        "Understand the purpose of write clear and specific prompts before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        },
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        },
+        {
+          "term": "hallucination",
+          "definition": "An AI-generated claim that is unsupported or incorrect."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Write clear and specific prompts",
+        "instructions": "Create two prompts about write clear and specific prompts: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain write clear and specific prompts in your own words.",
+        "Why is write clear and specific prompts useful in a real situation?",
+        "What mistake should a beginner avoid when learning write clear and specific prompts?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Write clear and specific prompts beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 4: Write clear and specific prompts",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l04-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain write clear and specific prompts in your own words. Include the most important idea a beginner should remember. Write a prompt about write clear and specific prompts that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to write clear and specific prompts. Create a weak prompt and a stronger revised prompt about write clear and specific prompts. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where write clear and specific prompts would be useful. Explain the connection. List two claims an AI might produce about write clear and specific prompts that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does write clear and specific prompts matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about write clear and specific prompts.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare write clear and specific prompts with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about write clear and specific prompts. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply write clear and specific prompts but gets confused. Describe the first three things you would check or clarify. Write a prompt about write clear and specific prompts that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about write clear and specific prompts. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about write clear and specific prompts. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of write clear and specific prompts. Include your steps, the result, and a short explanation. List two claims an AI might produce about write clear and specific prompts that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching write clear and specific prompts to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about write clear and specific prompts.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l04-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of write clear and specific prompts do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about write clear and specific prompts. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-05",
+      "lessonNumber": 5,
+      "title": "Give the AI useful context",
+      "description": "Provide background, audience, skill level, and relevant information without oversharing private data.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain give the ai useful context in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to give the ai useful context.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on give the ai useful context. Provide background, audience, skill level, and relevant information without oversharing private data. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Adding useful context",
+        "scenario": "A request for website feedback is more useful when it says the site is for a school club and must work on mobile.",
+        "takeaway": "Context helps an AI tailor its response to the task. Include only details that are relevant, such as skill level, project constraints, or intended audience. Avoid passwords, private records, and unnecessary personal information."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Context: I am building a static school-club website using HTML and CSS only. Task: Suggest a simple home-page structure. Do not add JavaScript.",
+        "explanation": "Context helps an AI tailor its response to the task. Include only details that are relevant, such as skill level, project constraints, or intended audience. Avoid passwords, private records, and unnecessary personal information."
+      },
+      "importantPoints": [
+        "Understand the purpose of give the ai useful context before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        },
+        {
+          "term": "hallucination",
+          "definition": "An AI-generated claim that is unsupported or incorrect."
+        },
+        {
+          "term": "verification",
+          "definition": "Checking a claim against reliable evidence."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Give the AI useful context",
+        "instructions": "Create two prompts about give the ai useful context: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain give the ai useful context in your own words.",
+        "Why is give the ai useful context useful in a real situation?",
+        "What mistake should a beginner avoid when learning give the ai useful context?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Give the AI useful context beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 5: Give the AI useful context",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l05-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain give the ai useful context in your own words. Include the most important idea a beginner should remember. Write a prompt about give the ai useful context that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to give the ai useful context. Create a weak prompt and a stronger revised prompt about give the ai useful context. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where give the ai useful context would be useful. Explain the connection. List two claims an AI might produce about give the ai useful context that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does give the ai useful context matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about give the ai useful context.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare give the ai useful context with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about give the ai useful context. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply give the ai useful context but gets confused. Describe the first three things you would check or clarify. Write a prompt about give the ai useful context that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about give the ai useful context. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about give the ai useful context. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of give the ai useful context. Include your steps, the result, and a short explanation. List two claims an AI might produce about give the ai useful context that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching give the ai useful context to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about give the ai useful context.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l05-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of give the ai useful context do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about give the ai useful context. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-06",
+      "lessonNumber": 6,
+      "title": "Prompt structure: role, task, context, format",
+      "description": "Use a repeatable structure to guide complex tasks and make responses easier to use.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain prompt structure: role, task, context, format in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to prompt structure: role, task, context, format.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on prompt structure: role, task, context, format. Use a repeatable structure to guide complex tasks and make responses easier to use. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "A repeatable prompt structure",
+        "scenario": "A teacher preparing a worksheet can specify the learner level, topic, number of questions, and answer format.",
+        "takeaway": "A practical structure is role, task, context, constraints, and output format. It is a checklist, not a magic formula; use the parts that genuinely help the task."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Role: Patient beginner tutor. Task: Teach HTML links. Context: First week of learning. Constraint: No frameworks. Format: explanation, code, line-by-line notes, and 3 exercises.",
+        "explanation": "A practical structure is role, task, context, constraints, and output format. It is a checklist, not a magic formula; use the parts that genuinely help the task."
+      },
+      "importantPoints": [
+        "Understand the purpose of prompt structure: role, task, context, format before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "hallucination",
+          "definition": "An AI-generated claim that is unsupported or incorrect."
+        },
+        {
+          "term": "verification",
+          "definition": "Checking a claim against reliable evidence."
+        },
+        {
+          "term": "privacy",
+          "definition": "Protection of personal or confidential information."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Prompt structure: role, task, context, format",
+        "instructions": "Create two prompts about prompt structure: role, task, context, format: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain prompt structure: role, task, context, format in your own words.",
+        "Why is prompt structure: role, task, context, format useful in a real situation?",
+        "What mistake should a beginner avoid when learning prompt structure: role, task, context, format?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Prompt structure: role, task, context, format beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 6: Prompt structure: role, task, context, format",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l06-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain prompt structure: role, task, context, format in your own words. Include the most important idea a beginner should remember. Write a prompt about prompt structure: role, task, context, format that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to prompt structure: role, task, context, format. Create a weak prompt and a stronger revised prompt about prompt structure: role, task, context, format. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where prompt structure: role, task, context, format would be useful. Explain the connection. List two claims an AI might produce about prompt structure: role, task, context, format that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does prompt structure: role, task, context, format matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about prompt structure: role, task, context, format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare prompt structure: role, task, context, format with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about prompt structure: role, task, context, format. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply prompt structure: role, task, context, format but gets confused. Describe the first three things you would check or clarify. Write a prompt about prompt structure: role, task, context, format that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about prompt structure: role, task, context, format. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about prompt structure: role, task, context, format. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of prompt structure: role, task, context, format. Include your steps, the result, and a short explanation. List two claims an AI might produce about prompt structure: role, task, context, format that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching prompt structure: role, task, context, format to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about prompt structure: role, task, context, format.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l06-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of prompt structure: role, task, context, format do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about prompt structure: role, task, context, format. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-07",
+      "lessonNumber": 7,
+      "title": "Use examples and step-by-step instructions",
+      "description": "Show the AI the style or pattern you want and break difficult work into smaller tasks.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain use examples and step-by-step instructions in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to use examples and step-by-step instructions.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on use examples and step-by-step instructions. Show the AI the style or pattern you want and break difficult work into smaller tasks. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Examples and smaller steps",
+        "scenario": "Ask for a page outline first, approve it, and only then ask for the full page content.",
+        "takeaway": "Examples show the pattern or style expected. Complex tasks are easier to manage when split into steps with a review after each step."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Show an example of a well-labelled HTML form, then ask the AI to create a second form for a library registration page using the same pattern.",
+        "explanation": "Examples show the pattern or style expected. Complex tasks are easier to manage when split into steps with a review after each step."
+      },
+      "importantPoints": [
+        "Understand the purpose of use examples and step-by-step instructions before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "verification",
+          "definition": "Checking a claim against reliable evidence."
+        },
+        {
+          "term": "privacy",
+          "definition": "Protection of personal or confidential information."
+        },
+        {
+          "term": "bias",
+          "definition": "A systematic tendency that can make outputs unfair or unbalanced."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Use examples and step-by-step instructions",
+        "instructions": "Create two prompts about use examples and step-by-step instructions: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain use examples and step-by-step instructions in your own words.",
+        "Why is use examples and step-by-step instructions useful in a real situation?",
+        "What mistake should a beginner avoid when learning use examples and step-by-step instructions?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Use examples and step-by-step instructions beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 7: Use examples and step-by-step instructions",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l07-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain use examples and step-by-step instructions in your own words. Include the most important idea a beginner should remember. Write a prompt about use examples and step-by-step instructions that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to use examples and step-by-step instructions. Create a weak prompt and a stronger revised prompt about use examples and step-by-step instructions. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where use examples and step-by-step instructions would be useful. Explain the connection. List two claims an AI might produce about use examples and step-by-step instructions that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does use examples and step-by-step instructions matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about use examples and step-by-step instructions.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare use examples and step-by-step instructions with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about use examples and step-by-step instructions. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply use examples and step-by-step instructions but gets confused. Describe the first three things you would check or clarify. Write a prompt about use examples and step-by-step instructions that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about use examples and step-by-step instructions. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about use examples and step-by-step instructions. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of use examples and step-by-step instructions. Include your steps, the result, and a short explanation. List two claims an AI might produce about use examples and step-by-step instructions that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching use examples and step-by-step instructions to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about use examples and step-by-step instructions.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l07-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of use examples and step-by-step instructions do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about use examples and step-by-step instructions. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-08",
+      "lessonNumber": 8,
+      "title": "Improve and refine prompts",
+      "description": "Review a response, identify what is missing, and revise the prompt to improve the next result.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain improve and refine prompts in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to improve and refine prompts.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on improve and refine prompts. Review a response, identify what is missing, and revise the prompt to improve the next result. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Refining a prompt",
+        "scenario": "If an explanation is too advanced, ask for simpler words and a concrete example rather than asking the same broad question again.",
+        "takeaway": "Prompt refinement is a feedback loop: inspect the response, identify a specific gap, and request a targeted change. Avoid restarting the whole task when a small correction is enough."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "First prompt: Explain CSS Grid. Follow-up: Your explanation skipped grid-template-columns. Explain that property with a 2-column example.",
+        "explanation": "Prompt refinement is a feedback loop: inspect the response, identify a specific gap, and request a targeted change. Avoid restarting the whole task when a small correction is enough."
+      },
+      "importantPoints": [
+        "Understand the purpose of improve and refine prompts before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "privacy",
+          "definition": "Protection of personal or confidential information."
+        },
+        {
+          "term": "bias",
+          "definition": "A systematic tendency that can make outputs unfair or unbalanced."
+        },
+        {
+          "term": "workflow",
+          "definition": "A repeatable sequence of steps for completing a task."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Improve and refine prompts",
+        "instructions": "Create two prompts about improve and refine prompts: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain improve and refine prompts in your own words.",
+        "Why is improve and refine prompts useful in a real situation?",
+        "What mistake should a beginner avoid when learning improve and refine prompts?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Improve and refine prompts beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 8: Improve and refine prompts",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l08-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain improve and refine prompts in your own words. Include the most important idea a beginner should remember. Write a prompt about improve and refine prompts that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to improve and refine prompts. Create a weak prompt and a stronger revised prompt about improve and refine prompts. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where improve and refine prompts would be useful. Explain the connection. List two claims an AI might produce about improve and refine prompts that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does improve and refine prompts matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about improve and refine prompts.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare improve and refine prompts with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about improve and refine prompts. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply improve and refine prompts but gets confused. Describe the first three things you would check or clarify. Write a prompt about improve and refine prompts that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about improve and refine prompts. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about improve and refine prompts. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of improve and refine prompts. Include your steps, the result, and a short explanation. List two claims an AI might produce about improve and refine prompts that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching improve and refine prompts to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about improve and refine prompts.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l08-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of improve and refine prompts do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about improve and refine prompts. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-09",
+      "lessonNumber": 9,
+      "title": "Use AI for learning and research",
+      "description": "Ask for explanations, study plans, summaries, and research help while checking important claims.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain use ai for learning and research in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to use ai for learning and research.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on use ai for learning and research. Ask for explanations, study plans, summaries, and research help while checking important claims. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Learning and researching with AI",
+        "scenario": "A student can ask for a summary of a topic, then compare it with a textbook or official documentation.",
+        "takeaway": "AI can help create study questions, explain unfamiliar terms, and organise research. Use it as a learning aid, then verify important claims with trustworthy sources and your own reasoning."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Ask for a beginner study guide on HTML forms. Require a list of concepts to verify using MDN and a short self-test.",
+        "explanation": "AI can help create study questions, explain unfamiliar terms, and organise research. Use it as a learning aid, then verify important claims with trustworthy sources and your own reasoning."
+      },
+      "importantPoints": [
+        "Understand the purpose of use ai for learning and research before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "bias",
+          "definition": "A systematic tendency that can make outputs unfair or unbalanced."
+        },
+        {
+          "term": "workflow",
+          "definition": "A repeatable sequence of steps for completing a task."
+        },
+        {
+          "term": "artificial intelligence",
+          "definition": "Computer systems designed to perform tasks associated with intelligent behaviour."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Use AI for learning and research",
+        "instructions": "Create two prompts about use ai for learning and research: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain use ai for learning and research in your own words.",
+        "Why is use ai for learning and research useful in a real situation?",
+        "What mistake should a beginner avoid when learning use ai for learning and research?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Use AI for learning and research beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 9: Use AI for learning and research",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l09-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain use ai for learning and research in your own words. Include the most important idea a beginner should remember. Write a prompt about use ai for learning and research that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to use ai for learning and research. Create a weak prompt and a stronger revised prompt about use ai for learning and research. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where use ai for learning and research would be useful. Explain the connection. List two claims an AI might produce about use ai for learning and research that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does use ai for learning and research matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about use ai for learning and research.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare use ai for learning and research with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about use ai for learning and research. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply use ai for learning and research but gets confused. Describe the first three things you would check or clarify. Write a prompt about use ai for learning and research that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about use ai for learning and research. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about use ai for learning and research. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of use ai for learning and research. Include your steps, the result, and a short explanation. List two claims an AI might produce about use ai for learning and research that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching use ai for learning and research to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about use ai for learning and research.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l09-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of use ai for learning and research do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about use ai for learning and research. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-10",
+      "lessonNumber": 10,
+      "title": "Use AI for programming",
+      "description": "Use AI to explain code, suggest tests, identify possible bugs, and support—not replace—your learning.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain use ai for programming in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to use ai for programming.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on use ai for programming. Use AI to explain code, suggest tests, identify possible bugs, and support—not replace—your learning. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Using AI while programming",
+        "scenario": "When a Python loop behaves unexpectedly, share a small reproducible example and ask for an explanation before accepting a proposed fix.",
+        "takeaway": "AI can explain code, suggest tests, and help interpret errors. You remain responsible for understanding, running, and reviewing the code. Do not paste secrets or private project data."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Prompt: Explain this short Python function line by line. Do not rewrite it yet. Then suggest 3 test inputs and expected outputs.",
+        "explanation": "AI can explain code, suggest tests, and help interpret errors. You remain responsible for understanding, running, and reviewing the code. Do not paste secrets or private project data."
+      },
+      "importantPoints": [
+        "Understand the purpose of use ai for programming before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "workflow",
+          "definition": "A repeatable sequence of steps for completing a task."
+        },
+        {
+          "term": "artificial intelligence",
+          "definition": "Computer systems designed to perform tasks associated with intelligent behaviour."
+        },
+        {
+          "term": "generative AI",
+          "definition": "AI that creates new content such as text, images, or code."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Use AI for programming",
+        "instructions": "Create two prompts about use ai for programming: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain use ai for programming in your own words.",
+        "Why is use ai for programming useful in a real situation?",
+        "What mistake should a beginner avoid when learning use ai for programming?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Use AI for programming beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 10: Use AI for programming",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l10-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain use ai for programming in your own words. Include the most important idea a beginner should remember. Write a prompt about use ai for programming that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to use ai for programming. Create a weak prompt and a stronger revised prompt about use ai for programming. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where use ai for programming would be useful. Explain the connection. List two claims an AI might produce about use ai for programming that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does use ai for programming matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about use ai for programming.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare use ai for programming with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about use ai for programming. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply use ai for programming but gets confused. Describe the first three things you would check or clarify. Write a prompt about use ai for programming that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about use ai for programming. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about use ai for programming. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of use ai for programming. Include your steps, the result, and a short explanation. List two claims an AI might produce about use ai for programming that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching use ai for programming to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about use ai for programming.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l10-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of use ai for programming do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about use ai for programming. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-11",
+      "lessonNumber": 11,
+      "title": "Verify AI-generated information",
+      "description": "Check facts, dates, calculations, citations, and code instead of assuming a confident answer is correct.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain verify ai-generated information in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to verify ai-generated information.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on verify ai-generated information. Check facts, dates, calculations, citations, and code instead of assuming a confident answer is correct. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Verifying generated information",
+        "scenario": "If an AI gives a command that changes system settings, check official documentation and understand the command before running it.",
+        "takeaway": "A confident tone does not guarantee correctness. Check factual claims against primary or reputable sources, recalculate numbers, open citations, and run code in a safe environment."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Review a sample AI answer containing three factual claims. Mark each as verified, unverified, or incorrect and explain what evidence you need.",
+        "explanation": "A confident tone does not guarantee correctness. Check factual claims against primary or reputable sources, recalculate numbers, open citations, and run code in a safe environment."
+      },
+      "importantPoints": [
+        "Understand the purpose of verify ai-generated information before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "artificial intelligence",
+          "definition": "Computer systems designed to perform tasks associated with intelligent behaviour."
+        },
+        {
+          "term": "generative AI",
+          "definition": "AI that creates new content such as text, images, or code."
+        },
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Verify AI-generated information",
+        "instructions": "Create two prompts about verify ai-generated information: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain verify ai-generated information in your own words.",
+        "Why is verify ai-generated information useful in a real situation?",
+        "What mistake should a beginner avoid when learning verify ai-generated information?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Verify AI-generated information beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 11: Verify AI-generated information",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l11-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain verify ai-generated information in your own words. Include the most important idea a beginner should remember. Write a prompt about verify ai-generated information that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to verify ai-generated information. Create a weak prompt and a stronger revised prompt about verify ai-generated information. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where verify ai-generated information would be useful. Explain the connection. List two claims an AI might produce about verify ai-generated information that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does verify ai-generated information matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about verify ai-generated information.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare verify ai-generated information with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about verify ai-generated information. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply verify ai-generated information but gets confused. Describe the first three things you would check or clarify. Write a prompt about verify ai-generated information that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about verify ai-generated information. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about verify ai-generated information. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of verify ai-generated information. Include your steps, the result, and a short explanation. List two claims an AI might produce about verify ai-generated information that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching verify ai-generated information to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about verify ai-generated information.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l11-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of verify ai-generated information do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about verify ai-generated information. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-12",
+      "lessonNumber": 12,
+      "title": "AI safety, privacy, and responsible use",
+      "description": "Protect sensitive information, respect copyright, and understand limitations and bias.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain ai safety, privacy, and responsible use in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to ai safety, privacy, and responsible use.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on ai safety, privacy, and responsible use. Protect sensitive information, respect copyright, and understand limitations and bias. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Privacy and responsible use",
+        "scenario": "A student can replace real names and phone numbers with fictional examples before asking for help formatting a contact list.",
+        "takeaway": "Do not share passwords, private keys, confidential student data, or personal records unless the tool and situation are explicitly approved. Consider copyright, bias, consent, and the impact of generated content."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Rewrite a prompt that contains a real person's private details so it uses fictional placeholders while preserving the task.",
+        "explanation": "Do not share passwords, private keys, confidential student data, or personal records unless the tool and situation are explicitly approved. Consider copyright, bias, consent, and the impact of generated content."
+      },
+      "importantPoints": [
+        "Understand the purpose of ai safety, privacy, and responsible use before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "generative AI",
+          "definition": "AI that creates new content such as text, images, or code."
+        },
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        },
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: AI safety, privacy, and responsible use",
+        "instructions": "Create two prompts about ai safety, privacy, and responsible use: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain ai safety, privacy, and responsible use in your own words.",
+        "Why is ai safety, privacy, and responsible use useful in a real situation?",
+        "What mistake should a beginner avoid when learning ai safety, privacy, and responsible use?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering AI safety, privacy, and responsible use beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 12: AI safety, privacy, and responsible use",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l12-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain ai safety, privacy, and responsible use in your own words. Include the most important idea a beginner should remember. Write a prompt about ai safety, privacy, and responsible use that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to ai safety, privacy, and responsible use. Create a weak prompt and a stronger revised prompt about ai safety, privacy, and responsible use. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where ai safety, privacy, and responsible use would be useful. Explain the connection. List two claims an AI might produce about ai safety, privacy, and responsible use that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does ai safety, privacy, and responsible use matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about ai safety, privacy, and responsible use.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare ai safety, privacy, and responsible use with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about ai safety, privacy, and responsible use. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply ai safety, privacy, and responsible use but gets confused. Describe the first three things you would check or clarify. Write a prompt about ai safety, privacy, and responsible use that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about ai safety, privacy, and responsible use. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about ai safety, privacy, and responsible use. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of ai safety, privacy, and responsible use. Include your steps, the result, and a short explanation. List two claims an AI might produce about ai safety, privacy, and responsible use that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching ai safety, privacy, and responsible use to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about ai safety, privacy, and responsible use.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l12-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of ai safety, privacy, and responsible use do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about ai safety, privacy, and responsible use. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-13",
+      "lessonNumber": 13,
+      "title": "Choose the right AI tool for a task",
+      "description": "Compare tools by capability, cost, privacy, output quality, and the task you need to complete.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain choose the right ai tool for a task in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to choose the right ai tool for a task.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on choose the right ai tool for a task. Compare tools by capability, cost, privacy, output quality, and the task you need to complete. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Selecting an appropriate tool",
+        "scenario": "A text assistant may suit outlining, while an image-generation tool may suit creating an original illustration.",
+        "takeaway": "Choose a tool by matching its capabilities to the task. Consider quality, privacy, accessibility, cost, file support, and whether its output can be checked."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Compare two available tools for drafting a study guide. Create criteria for quality, privacy, cost, and export options; do not assume one is best for every task.",
+        "explanation": "Choose a tool by matching its capabilities to the task. Consider quality, privacy, accessibility, cost, file support, and whether its output can be checked."
+      },
+      "importantPoints": [
+        "Understand the purpose of choose the right ai tool for a task before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "prompt",
+          "definition": "The instruction or input supplied to an AI system."
+        },
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        },
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Choose the right AI tool for a task",
+        "instructions": "Create two prompts about choose the right ai tool for a task: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain choose the right ai tool for a task in your own words.",
+        "Why is choose the right ai tool for a task useful in a real situation?",
+        "What mistake should a beginner avoid when learning choose the right ai tool for a task?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Choose the right AI tool for a task beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 13: Choose the right AI tool for a task",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l13-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain choose the right ai tool for a task in your own words. Include the most important idea a beginner should remember. Write a prompt about choose the right ai tool for a task that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to choose the right ai tool for a task. Create a weak prompt and a stronger revised prompt about choose the right ai tool for a task. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where choose the right ai tool for a task would be useful. Explain the connection. List two claims an AI might produce about choose the right ai tool for a task that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does choose the right ai tool for a task matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about choose the right ai tool for a task.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare choose the right ai tool for a task with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about choose the right ai tool for a task. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply choose the right ai tool for a task but gets confused. Describe the first three things you would check or clarify. Write a prompt about choose the right ai tool for a task that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about choose the right ai tool for a task. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about choose the right ai tool for a task. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of choose the right ai tool for a task. Include your steps, the result, and a short explanation. List two claims an AI might produce about choose the right ai tool for a task that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching choose the right ai tool for a task to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about choose the right ai tool for a task.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l13-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of choose the right ai tool for a task do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about choose the right ai tool for a task. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-14",
+      "lessonNumber": 14,
+      "title": "Build a repeatable AI workflow",
+      "description": "Plan a task, prepare context, prompt, review, verify, revise, and save the final output.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain build a repeatable ai workflow in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to build a repeatable ai workflow.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on build a repeatable ai workflow. Plan a task, prepare context, prompt, review, verify, revise, and save the final output. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Creating a repeatable workflow",
+        "scenario": "A weekly lesson-planning workflow can reuse the same checklist while changing the subject and learning goals.",
+        "takeaway": "A workflow is a sequence that can be repeated: define the goal, prepare safe context, write the prompt, review the output, verify important points, revise, and save the result."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Design a six-step workflow for using AI to prepare a beginner programming worksheet. Include a verification step and a privacy check.",
+        "explanation": "A workflow is a sequence that can be repeated: define the goal, prepare safe context, write the prompt, review the output, verify important points, revise, and save the result."
+      },
+      "importantPoints": [
+        "Understand the purpose of build a repeatable ai workflow before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "context",
+          "definition": "Background information that helps define a task."
+        },
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        },
+        {
+          "term": "hallucination",
+          "definition": "An AI-generated claim that is unsupported or incorrect."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Build a repeatable AI workflow",
+        "instructions": "Create two prompts about build a repeatable ai workflow: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain build a repeatable ai workflow in your own words.",
+        "Why is build a repeatable ai workflow useful in a real situation?",
+        "What mistake should a beginner avoid when learning build a repeatable ai workflow?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Build a repeatable AI workflow beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 14: Build a repeatable AI workflow",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l14-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain build a repeatable ai workflow in your own words. Include the most important idea a beginner should remember. Write a prompt about build a repeatable ai workflow that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to build a repeatable ai workflow. Create a weak prompt and a stronger revised prompt about build a repeatable ai workflow. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where build a repeatable ai workflow would be useful. Explain the connection. List two claims an AI might produce about build a repeatable ai workflow that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does build a repeatable ai workflow matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about build a repeatable ai workflow.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare build a repeatable ai workflow with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about build a repeatable ai workflow. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply build a repeatable ai workflow but gets confused. Describe the first three things you would check or clarify. Write a prompt about build a repeatable ai workflow that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about build a repeatable ai workflow. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about build a repeatable ai workflow. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of build a repeatable ai workflow. Include your steps, the result, and a short explanation. List two claims an AI might produce about build a repeatable ai workflow that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching build a repeatable ai workflow to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about build a repeatable ai workflow.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l14-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of build a repeatable ai workflow do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about build a repeatable ai workflow. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "ai-lesson-15",
+      "lessonNumber": 15,
+      "title": "Final practical prompt project",
+      "description": "Create and evaluate a prompt workflow for a real learning or productivity task.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain final practical prompt project in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to final practical prompt project.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on final practical prompt project. Create and evaluate a prompt workflow for a real learning or productivity task. An AI response is shaped by the prompt and the system's capabilities, but it is not guaranteed to be correct. Your job is to communicate the task clearly, provide only relevant context, set useful boundaries, and evaluate the response instead of accepting it automatically."
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Write a first prompt, read the response, and assess it against the task. Identify one thing that is useful and one thing that is missing or uncertain. Revise only the part of the prompt that needs improvement. For important claims, use reliable sources or direct tests to verify them."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common mistake is assuming a longer prompt is always better or treating a confident answer as proof. Include relevant details, not unnecessary private information. Ask for evidence or a clearer explanation when needed, and independently verify high-impact facts, calculations, and code."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Final prompt project",
+        "scenario": "Build a prompt that helps a beginner plan a small Python project, then evaluate whether the result is understandable, safe, and achievable.",
+        "takeaway": "A strong final project demonstrates a real task, a clear prompt, an evaluation method, and revisions based on evidence. The goal is not simply to get a long answer; it is to produce a useful and checked result."
+      },
+      "codeExample": {
+        "language": "text",
+        "code": "Create a prompt workflow for one learning task. Submit the original prompt, AI response summary, verification notes, one revision, and a short reflection.",
+        "explanation": "A strong final project demonstrates a real task, a clear prompt, an evaluation method, and revisions based on evidence. The goal is not simply to get a long answer; it is to produce a useful and checked result."
+      },
+      "importantPoints": [
+        "Understand the purpose of final practical prompt project before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "constraint",
+          "definition": "A boundary or requirement the output must follow."
+        },
+        {
+          "term": "hallucination",
+          "definition": "An AI-generated claim that is unsupported or incorrect."
+        },
+        {
+          "term": "verification",
+          "definition": "Checking a claim against reliable evidence."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Final practical prompt project",
+        "instructions": "Create two prompts about final practical prompt project: one basic version and one improved version. Compare their outputs, identify what changed, and verify any factual claims.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain final practical prompt project in your own words.",
+        "Why is final practical prompt project useful in a real situation?",
+        "What mistake should a beginner avoid when learning final practical prompt project?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "AI Prompt Engineering Final practical prompt project beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://learnprompting.org/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.microsoft.com/en-us/ai/ai-for-beginners"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 15: Final practical prompt project",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "ai-l15-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain final practical prompt project in your own words. Include the most important idea a beginner should remember. Write a prompt about final practical prompt project that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to final practical prompt project. Create a weak prompt and a stronger revised prompt about final practical prompt project. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where final practical prompt project would be useful. Explain the connection. List two claims an AI might produce about final practical prompt project that you would need to verify, and name suitable evidence.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does final practical prompt project matter? Give two reasons and support each with an example. Explain what private or irrelevant information should be left out of a prompt about final practical prompt project.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare final practical prompt project with a closely related idea from this course. State one similarity and two differences. Create a simple checklist for evaluating an AI response about final practical prompt project. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply final practical prompt project but gets confused. Describe the first three things you would check or clarify. Write a prompt about final practical prompt project that includes a clear task, relevant context, and a requested output format.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about final practical prompt project. Explain why it is incorrect and how to avoid it. Create a weak prompt and a stronger revised prompt about final practical prompt project. Explain why the revision is better.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of final practical prompt project. Include your steps, the result, and a short explanation. List two claims an AI might produce about final practical prompt project that you would need to verify, and name suitable evidence.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching final practical prompt project to a classmate. Write a short explanation using simple language and one example. Explain what private or irrelevant information should be left out of a prompt about final practical prompt project.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "ai-l15-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of final practical prompt project do you understand best, and what part needs more practice? Give a specific next step. Create a simple checklist for evaluating an AI response about final practical prompt project. Include accuracy and usefulness.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    }
+  ]
+}

@@ -1,0 +1,3033 @@
+{
+  "schemaVersion": "1.0.0",
+  "course": {
+    "id": "python",
+    "title": "Python Programming",
+    "icon": "🐍",
+    "description": "Start programming with Python, practise problem-solving, and build small projects.",
+    "videoQuery": "Python programming beginner full course",
+    "resources": [
+      "https://docs.python.org/3/tutorial/",
+      "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+    ]
+  },
+  "lessonCount": 15,
+  "assignmentQuestionCount": 150,
+  "lessons": [
+    {
+      "id": "python-lesson-01",
+      "lessonNumber": 1,
+      "title": "What programming is",
+      "description": "Learn what a program is, how instructions are executed, and where Python is used.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain what programming is in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to what programming is.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on what programming is. Learn what a program is, how instructions are executed, and where Python is used. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Instructions and program flow",
+        "scenario": "A calculator follows steps: receive two numbers, perform an operation, and display the result.",
+        "takeaway": "A program is a sequence of instructions. Python executes statements in order, while conditions, loops, and function calls can change which instruction runs next."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "number = 5\nprint(number * 2)\n# Output: 10",
+        "explanation": "A program is a sequence of instructions. Python executes statements in order, while conditions, loops, and function calls can change which instruction runs next."
+      },
+      "importantPoints": [
+        "Understand the purpose of what programming is before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "program",
+          "definition": "A set of instructions a computer can execute."
+        },
+        {
+          "term": "interpreter",
+          "definition": "A program that runs Python code."
+        },
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: What programming is",
+        "instructions": "Write and run a small Python experiment about what programming is. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain what programming is in your own words.",
+        "Why is what programming is useful in a real situation?",
+        "What mistake should a beginner avoid when learning what programming is?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming What programming is beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 1: What programming is",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l01-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain what programming is in your own words. Include the most important idea a beginner should remember. Write a short Python example about what programming is. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to what programming is. Predict the output of a small Python program you create about what programming is, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where what programming is would be useful. Explain the connection. Test your what programming is example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does what programming is matter? Give two reasons and support each with an example. Describe one likely Python error related to what programming is and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare what programming is with a closely related idea from this course. State one similarity and two differences. Improve your what programming is example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply what programming is but gets confused. Describe the first three things you would check or clarify. Write a short Python example about what programming is. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about what programming is. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about what programming is, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of what programming is. Include your steps, the result, and a short explanation. Test your what programming is example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching what programming is to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to what programming is and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l01-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of what programming is do you understand best, and what part needs more practice? Give a specific next step. Improve your what programming is example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-02",
+      "lessonNumber": 2,
+      "title": "Install Python and run your first program",
+      "description": "Understand the Python interpreter, editor, terminal, and how to run a .py file.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain install python and run your first program in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to install python and run your first program.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on install python and run your first program. Understand the Python interpreter, editor, terminal, and how to run a .py file. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Running a Python file",
+        "scenario": "Saving hello.py and running python hello.py asks the installed Python interpreter to execute that file.",
+        "takeaway": "Python source files commonly use the .py extension. The interpreter reads the file and executes its statements. A terminal lets you move to the project folder and run the file."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "print(\"Hello, CodeStar!\")\n\n# In a terminal, from the file folder:\n# python hello.py",
+        "explanation": "Python source files commonly use the .py extension. The interpreter reads the file and executes its statements. A terminal lets you move to the project folder and run the file."
+      },
+      "importantPoints": [
+        "Understand the purpose of install python and run your first program before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "interpreter",
+          "definition": "A program that runs Python code."
+        },
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        },
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Install Python and run your first program",
+        "instructions": "Write and run a small Python experiment about install python and run your first program. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain install python and run your first program in your own words.",
+        "Why is install python and run your first program useful in a real situation?",
+        "What mistake should a beginner avoid when learning install python and run your first program?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Install Python and run your first program beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 2: Install Python and run your first program",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l02-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain install python and run your first program in your own words. Include the most important idea a beginner should remember. Write a short Python example about install python and run your first program. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to install python and run your first program. Predict the output of a small Python program you create about install python and run your first program, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where install python and run your first program would be useful. Explain the connection. Test your install python and run your first program example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does install python and run your first program matter? Give two reasons and support each with an example. Describe one likely Python error related to install python and run your first program and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare install python and run your first program with a closely related idea from this course. State one similarity and two differences. Improve your install python and run your first program example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply install python and run your first program but gets confused. Describe the first three things you would check or clarify. Write a short Python example about install python and run your first program. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about install python and run your first program. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about install python and run your first program, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of install python and run your first program. Include your steps, the result, and a short explanation. Test your install python and run your first program example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching install python and run your first program to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to install python and run your first program and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l02-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of install python and run your first program do you understand best, and what part needs more practice? Give a specific next step. Improve your install python and run your first program example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-03",
+      "lessonNumber": 3,
+      "title": "Variables and assignment",
+      "description": "Store values using names and understand assignment, naming rules, and reassignment.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain variables and assignment in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to variables and assignment.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on variables and assignment. Store values using names and understand assignment, naming rules, and reassignment. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Names and assignment",
+        "scenario": "A school program can store a learner name and change it when another learner signs in.",
+        "takeaway": "A variable is a name that refers to a value. The equals sign in an assignment statement stores a reference to the value under that name; it does not mean mathematical equality. A variable can later be reassigned."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "student_name = \"Mia\"\nscore = 10\nscore = 15\nprint(student_name, score)",
+        "explanation": "A variable is a name that refers to a value. The equals sign in an assignment statement stores a reference to the value under that name; it does not mean mathematical equality. A variable can later be reassigned."
+      },
+      "importantPoints": [
+        "Understand the purpose of variables and assignment before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        },
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        },
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Variables and assignment",
+        "instructions": "Write and run a small Python experiment about variables and assignment. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain variables and assignment in your own words.",
+        "Why is variables and assignment useful in a real situation?",
+        "What mistake should a beginner avoid when learning variables and assignment?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Variables and assignment beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 3: Variables and assignment",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l03-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain variables and assignment in your own words. Include the most important idea a beginner should remember. Write a short Python example about variables and assignment. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to variables and assignment. Predict the output of a small Python program you create about variables and assignment, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where variables and assignment would be useful. Explain the connection. Test your variables and assignment example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does variables and assignment matter? Give two reasons and support each with an example. Describe one likely Python error related to variables and assignment and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare variables and assignment with a closely related idea from this course. State one similarity and two differences. Improve your variables and assignment example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply variables and assignment but gets confused. Describe the first three things you would check or clarify. Write a short Python example about variables and assignment. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about variables and assignment. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about variables and assignment, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of variables and assignment. Include your steps, the result, and a short explanation. Test your variables and assignment example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching variables and assignment to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to variables and assignment and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l03-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of variables and assignment do you understand best, and what part needs more practice? Give a specific next step. Improve your variables and assignment example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-04",
+      "lessonNumber": 4,
+      "title": "Numbers, strings, and booleans",
+      "description": "Recognize int, float, str, and bool values and choose the right type for a task.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain numbers, strings, and booleans in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to numbers, strings, and booleans.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on numbers, strings, and booleans. Recognize int, float, str, and bool values and choose the right type for a task. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Choosing a data type",
+        "scenario": "A learner age can be an integer, a fee can be a decimal number, a name is text, and a pass status is Boolean.",
+        "takeaway": "An int represents whole numbers, float represents numbers with a fractional part, str represents text, and bool represents True or False. The type affects which operations make sense."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "age = 18\nfee = 12.50\nname = \"Mia\"\npassed = True\nprint(type(age), type(fee), type(name), type(passed))",
+        "explanation": "An int represents whole numbers, float represents numbers with a fractional part, str represents text, and bool represents True or False. The type affects which operations make sense."
+      },
+      "importantPoints": [
+        "Understand the purpose of numbers, strings, and booleans before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        },
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        },
+        {
+          "term": "condition",
+          "definition": "A test that evaluates to True or False."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Numbers, strings, and booleans",
+        "instructions": "Write and run a small Python experiment about numbers, strings, and booleans. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain numbers, strings, and booleans in your own words.",
+        "Why is numbers, strings, and booleans useful in a real situation?",
+        "What mistake should a beginner avoid when learning numbers, strings, and booleans?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Numbers, strings, and booleans beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 4: Numbers, strings, and booleans",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l04-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain numbers, strings, and booleans in your own words. Include the most important idea a beginner should remember. Write a short Python example about numbers, strings, and booleans. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to numbers, strings, and booleans. Predict the output of a small Python program you create about numbers, strings, and booleans, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where numbers, strings, and booleans would be useful. Explain the connection. Test your numbers, strings, and booleans example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does numbers, strings, and booleans matter? Give two reasons and support each with an example. Describe one likely Python error related to numbers, strings, and booleans and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare numbers, strings, and booleans with a closely related idea from this course. State one similarity and two differences. Improve your numbers, strings, and booleans example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply numbers, strings, and booleans but gets confused. Describe the first three things you would check or clarify. Write a short Python example about numbers, strings, and booleans. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about numbers, strings, and booleans. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about numbers, strings, and booleans, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of numbers, strings, and booleans. Include your steps, the result, and a short explanation. Test your numbers, strings, and booleans example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching numbers, strings, and booleans to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to numbers, strings, and booleans and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l04-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of numbers, strings, and booleans do you understand best, and what part needs more practice? Give a specific next step. Improve your numbers, strings, and booleans example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-05",
+      "lessonNumber": 5,
+      "title": "Input and output",
+      "description": "Read information with input(), display results with print(), and convert user input.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain input and output in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to input and output.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on input and output. Read information with input(), display results with print(), and convert user input. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Receiving and displaying information",
+        "scenario": "A program can ask for the number of books borrowed and calculate a total.",
+        "takeaway": "input() displays a prompt and returns what the user types as a string. print() displays information. Convert input to int or float when a calculation needs a number, and handle invalid input when appropriate."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "quantity = int(input(\"How many books? \"))\nprint(\"Books borrowed:\", quantity)",
+        "explanation": "input() displays a prompt and returns what the user types as a string. print() displays information. Convert input to int or float when a calculation needs a number, and handle invalid input when appropriate."
+      },
+      "importantPoints": [
+        "Understand the purpose of input and output before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        },
+        {
+          "term": "condition",
+          "definition": "A test that evaluates to True or False."
+        },
+        {
+          "term": "loop",
+          "definition": "A structure that repeats instructions."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Input and output",
+        "instructions": "Write and run a small Python experiment about input and output. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain input and output in your own words.",
+        "Why is input and output useful in a real situation?",
+        "What mistake should a beginner avoid when learning input and output?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Input and output beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 5: Input and output",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l05-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain input and output in your own words. Include the most important idea a beginner should remember. Write a short Python example about input and output. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to input and output. Predict the output of a small Python program you create about input and output, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where input and output would be useful. Explain the connection. Test your input and output example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does input and output matter? Give two reasons and support each with an example. Describe one likely Python error related to input and output and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare input and output with a closely related idea from this course. State one similarity and two differences. Improve your input and output example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply input and output but gets confused. Describe the first three things you would check or clarify. Write a short Python example about input and output. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about input and output. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about input and output, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of input and output. Include your steps, the result, and a short explanation. Test your input and output example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching input and output to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to input and output and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l05-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of input and output do you understand best, and what part needs more practice? Give a specific next step. Improve your input and output example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-06",
+      "lessonNumber": 6,
+      "title": "Arithmetic and comparison operators",
+      "description": "Use arithmetic, comparison, assignment, and logical operators in expressions.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain arithmetic and comparison operators in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to arithmetic and comparison operators.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on arithmetic and comparison operators. Use arithmetic, comparison, assignment, and logical operators in expressions. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Operators and expressions",
+        "scenario": "A shop program can calculate a total price and check whether the customer has enough money.",
+        "takeaway": "Arithmetic operators calculate values, comparison operators compare values, and logical operators combine Boolean expressions. Operator precedence determines the order of evaluation, so parentheses can make an expression clearer."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "price = 8\nquantity = 3\ntotal = price * quantity\nprint(total >= 20)",
+        "explanation": "Arithmetic operators calculate values, comparison operators compare values, and logical operators combine Boolean expressions. Operator precedence determines the order of evaluation, so parentheses can make an expression clearer."
+      },
+      "importantPoints": [
+        "Understand the purpose of arithmetic and comparison operators before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "condition",
+          "definition": "A test that evaluates to True or False."
+        },
+        {
+          "term": "loop",
+          "definition": "A structure that repeats instructions."
+        },
+        {
+          "term": "function",
+          "definition": "A reusable named block of code."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Arithmetic and comparison operators",
+        "instructions": "Write and run a small Python experiment about arithmetic and comparison operators. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain arithmetic and comparison operators in your own words.",
+        "Why is arithmetic and comparison operators useful in a real situation?",
+        "What mistake should a beginner avoid when learning arithmetic and comparison operators?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Arithmetic and comparison operators beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 6: Arithmetic and comparison operators",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l06-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain arithmetic and comparison operators in your own words. Include the most important idea a beginner should remember. Write a short Python example about arithmetic and comparison operators. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to arithmetic and comparison operators. Predict the output of a small Python program you create about arithmetic and comparison operators, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where arithmetic and comparison operators would be useful. Explain the connection. Test your arithmetic and comparison operators example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does arithmetic and comparison operators matter? Give two reasons and support each with an example. Describe one likely Python error related to arithmetic and comparison operators and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare arithmetic and comparison operators with a closely related idea from this course. State one similarity and two differences. Improve your arithmetic and comparison operators example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply arithmetic and comparison operators but gets confused. Describe the first three things you would check or clarify. Write a short Python example about arithmetic and comparison operators. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about arithmetic and comparison operators. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about arithmetic and comparison operators, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of arithmetic and comparison operators. Include your steps, the result, and a short explanation. Test your arithmetic and comparison operators example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching arithmetic and comparison operators to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to arithmetic and comparison operators and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l06-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of arithmetic and comparison operators do you understand best, and what part needs more practice? Give a specific next step. Improve your arithmetic and comparison operators example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-07",
+      "lessonNumber": 7,
+      "title": "Conditions: if, elif, and else",
+      "description": "Make a program choose what to do based on conditions and Boolean expressions.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain conditions: if, elif, and else in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to conditions: if, elif, and else.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on conditions: if, elif, and else. Make a program choose what to do based on conditions and Boolean expressions. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Making decisions",
+        "scenario": "A grading program can print Pass when a score meets the required threshold and Needs practice otherwise.",
+        "takeaway": "if runs a block when its condition is true. elif checks another condition when earlier conditions were false. else handles the remaining case. Indentation defines each block."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "score = 72\nif score >= 80:\n    print(\"Excellent\")\nelif score >= 50:\n    print(\"Pass\")\nelse:\n    print(\"Keep practising\")",
+        "explanation": "if runs a block when its condition is true. elif checks another condition when earlier conditions were false. else handles the remaining case. Indentation defines each block."
+      },
+      "importantPoints": [
+        "Understand the purpose of conditions: if, elif, and else before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "loop",
+          "definition": "A structure that repeats instructions."
+        },
+        {
+          "term": "function",
+          "definition": "A reusable named block of code."
+        },
+        {
+          "term": "parameter",
+          "definition": "A named input listed in a function definition."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Conditions: if, elif, and else",
+        "instructions": "Write and run a small Python experiment about conditions: if, elif, and else. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain conditions: if, elif, and else in your own words.",
+        "Why is conditions: if, elif, and else useful in a real situation?",
+        "What mistake should a beginner avoid when learning conditions: if, elif, and else?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Conditions: if, elif, and else beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 7: Conditions: if, elif, and else",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l07-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain conditions: if, elif, and else in your own words. Include the most important idea a beginner should remember. Write a short Python example about conditions: if, elif, and else. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to conditions: if, elif, and else. Predict the output of a small Python program you create about conditions: if, elif, and else, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where conditions: if, elif, and else would be useful. Explain the connection. Test your conditions: if, elif, and else example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does conditions: if, elif, and else matter? Give two reasons and support each with an example. Describe one likely Python error related to conditions: if, elif, and else and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare conditions: if, elif, and else with a closely related idea from this course. State one similarity and two differences. Improve your conditions: if, elif, and else example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply conditions: if, elif, and else but gets confused. Describe the first three things you would check or clarify. Write a short Python example about conditions: if, elif, and else. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about conditions: if, elif, and else. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about conditions: if, elif, and else, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of conditions: if, elif, and else. Include your steps, the result, and a short explanation. Test your conditions: if, elif, and else example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching conditions: if, elif, and else to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to conditions: if, elif, and else and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l07-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of conditions: if, elif, and else do you understand best, and what part needs more practice? Give a specific next step. Improve your conditions: if, elif, and else example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-08",
+      "lessonNumber": 8,
+      "title": "For loops and range",
+      "description": "Repeat instructions over sequences and use range() to control repetition.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain for loops and range in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to for loops and range.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on for loops and range. Repeat instructions over sequences and use range() to control repetition. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Repeating with for and range",
+        "scenario": "A program can print numbered steps from 1 through 5.",
+        "takeaway": "A for loop processes each item in an iterable. range() produces a sequence of integers; its stop value is excluded. Use a loop variable to refer to the current item or number."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "for number in range(1, 6):\n    print(\"Step\", number)",
+        "explanation": "A for loop processes each item in an iterable. range() produces a sequence of integers; its stop value is excluded. Use a loop variable to refer to the current item or number."
+      },
+      "importantPoints": [
+        "Understand the purpose of for loops and range before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "function",
+          "definition": "A reusable named block of code."
+        },
+        {
+          "term": "parameter",
+          "definition": "A named input listed in a function definition."
+        },
+        {
+          "term": "exception",
+          "definition": "An event that interrupts normal program execution."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: For loops and range",
+        "instructions": "Write and run a small Python experiment about for loops and range. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain for loops and range in your own words.",
+        "Why is for loops and range useful in a real situation?",
+        "What mistake should a beginner avoid when learning for loops and range?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming For loops and range beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 8: For loops and range",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l08-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain for loops and range in your own words. Include the most important idea a beginner should remember. Write a short Python example about for loops and range. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to for loops and range. Predict the output of a small Python program you create about for loops and range, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where for loops and range would be useful. Explain the connection. Test your for loops and range example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does for loops and range matter? Give two reasons and support each with an example. Describe one likely Python error related to for loops and range and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare for loops and range with a closely related idea from this course. State one similarity and two differences. Improve your for loops and range example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply for loops and range but gets confused. Describe the first three things you would check or clarify. Write a short Python example about for loops and range. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about for loops and range. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about for loops and range, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of for loops and range. Include your steps, the result, and a short explanation. Test your for loops and range example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching for loops and range to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to for loops and range and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l08-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of for loops and range do you understand best, and what part needs more practice? Give a specific next step. Improve your for loops and range example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-09",
+      "lessonNumber": 9,
+      "title": "While loops",
+      "description": "Repeat work while a condition remains true and prevent accidental infinite loops.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain while loops in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to while loops.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on while loops. Repeat work while a condition remains true and prevent accidental infinite loops. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Repeating while a condition is true",
+        "scenario": "A menu can continue displaying until the user chooses the exit option.",
+        "takeaway": "A while loop repeats as long as its condition remains true. Update the state used by the condition so the loop can eventually stop. Be careful with conditions that never become false."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "choice = \"\"\nwhile choice != \"q\":\n    choice = input(\"Type q to quit: \")",
+        "explanation": "A while loop repeats as long as its condition remains true. Update the state used by the condition so the loop can eventually stop. Be careful with conditions that never become false."
+      },
+      "importantPoints": [
+        "Understand the purpose of while loops before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "parameter",
+          "definition": "A named input listed in a function definition."
+        },
+        {
+          "term": "exception",
+          "definition": "An event that interrupts normal program execution."
+        },
+        {
+          "term": "program",
+          "definition": "A set of instructions a computer can execute."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: While loops",
+        "instructions": "Write and run a small Python experiment about while loops. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain while loops in your own words.",
+        "Why is while loops useful in a real situation?",
+        "What mistake should a beginner avoid when learning while loops?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming While loops beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 9: While loops",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l09-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain while loops in your own words. Include the most important idea a beginner should remember. Write a short Python example about while loops. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to while loops. Predict the output of a small Python program you create about while loops, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where while loops would be useful. Explain the connection. Test your while loops example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does while loops matter? Give two reasons and support each with an example. Describe one likely Python error related to while loops and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare while loops with a closely related idea from this course. State one similarity and two differences. Improve your while loops example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply while loops but gets confused. Describe the first three things you would check or clarify. Write a short Python example about while loops. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about while loops. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about while loops, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of while loops. Include your steps, the result, and a short explanation. Test your while loops example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching while loops to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to while loops and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l09-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of while loops do you understand best, and what part needs more practice? Give a specific next step. Improve your while loops example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-10",
+      "lessonNumber": 10,
+      "title": "Functions and parameters",
+      "description": "Create reusable functions with def, pass arguments, and return results.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain functions and parameters in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to functions and parameters.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on functions and parameters. Create reusable functions with def, pass arguments, and return results. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Reusable functions",
+        "scenario": "A program can use one function to calculate a shopping total each time a customer adds items.",
+        "takeaway": "A function groups instructions under a name. Parameters receive input values; arguments are the actual values supplied when calling the function. return sends a result back to the caller."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "def calculate_total(price, quantity):\n    return price * quantity\n\ntotal = calculate_total(5, 4)\nprint(total)",
+        "explanation": "A function groups instructions under a name. Parameters receive input values; arguments are the actual values supplied when calling the function. return sends a result back to the caller."
+      },
+      "importantPoints": [
+        "Understand the purpose of functions and parameters before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "exception",
+          "definition": "An event that interrupts normal program execution."
+        },
+        {
+          "term": "program",
+          "definition": "A set of instructions a computer can execute."
+        },
+        {
+          "term": "interpreter",
+          "definition": "A program that runs Python code."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Functions and parameters",
+        "instructions": "Write and run a small Python experiment about functions and parameters. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain functions and parameters in your own words.",
+        "Why is functions and parameters useful in a real situation?",
+        "What mistake should a beginner avoid when learning functions and parameters?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Functions and parameters beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 10: Functions and parameters",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l10-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain functions and parameters in your own words. Include the most important idea a beginner should remember. Write a short Python example about functions and parameters. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to functions and parameters. Predict the output of a small Python program you create about functions and parameters, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where functions and parameters would be useful. Explain the connection. Test your functions and parameters example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does functions and parameters matter? Give two reasons and support each with an example. Describe one likely Python error related to functions and parameters and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare functions and parameters with a closely related idea from this course. State one similarity and two differences. Improve your functions and parameters example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply functions and parameters but gets confused. Describe the first three things you would check or clarify. Write a short Python example about functions and parameters. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about functions and parameters. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about functions and parameters, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of functions and parameters. Include your steps, the result, and a short explanation. Test your functions and parameters example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching functions and parameters to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to functions and parameters and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l10-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of functions and parameters do you understand best, and what part needs more practice? Give a specific next step. Improve your functions and parameters example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-11",
+      "lessonNumber": 11,
+      "title": "Lists and list methods",
+      "description": "Store ordered collections, access indexes, update items, and use common list methods.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain lists and list methods in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to lists and list methods.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on lists and list methods. Store ordered collections, access indexes, update items, and use common list methods. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Working with lists",
+        "scenario": "A learner app can keep a list of course names selected by a student.",
+        "takeaway": "A list stores an ordered collection. Indexes start at zero. Lists can be changed; append adds an item, remove removes a matching item, and len reports the number of items."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "courses = [\"HTML\", \"Python\"]\ncourses.append(\"CSS\")\nprint(courses[0])\nprint(len(courses))",
+        "explanation": "A list stores an ordered collection. Indexes start at zero. Lists can be changed; append adds an item, remove removes a matching item, and len reports the number of items."
+      },
+      "importantPoints": [
+        "Understand the purpose of lists and list methods before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "program",
+          "definition": "A set of instructions a computer can execute."
+        },
+        {
+          "term": "interpreter",
+          "definition": "A program that runs Python code."
+        },
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Lists and list methods",
+        "instructions": "Write and run a small Python experiment about lists and list methods. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain lists and list methods in your own words.",
+        "Why is lists and list methods useful in a real situation?",
+        "What mistake should a beginner avoid when learning lists and list methods?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Lists and list methods beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 11: Lists and list methods",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l11-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain lists and list methods in your own words. Include the most important idea a beginner should remember. Write a short Python example about lists and list methods. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to lists and list methods. Predict the output of a small Python program you create about lists and list methods, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where lists and list methods would be useful. Explain the connection. Test your lists and list methods example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does lists and list methods matter? Give two reasons and support each with an example. Describe one likely Python error related to lists and list methods and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare lists and list methods with a closely related idea from this course. State one similarity and two differences. Improve your lists and list methods example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply lists and list methods but gets confused. Describe the first three things you would check or clarify. Write a short Python example about lists and list methods. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about lists and list methods. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about lists and list methods, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of lists and list methods. Include your steps, the result, and a short explanation. Test your lists and list methods example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching lists and list methods to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to lists and list methods and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l11-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of lists and list methods do you understand best, and what part needs more practice? Give a specific next step. Improve your lists and list methods example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-12",
+      "lessonNumber": 12,
+      "title": "Dictionaries and key-value data",
+      "description": "Store related values under keys and retrieve, add, or update dictionary entries.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain dictionaries and key-value data in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to dictionaries and key-value data.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on dictionaries and key-value data. Store related values under keys and retrieve, add, or update dictionary entries. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Working with dictionaries",
+        "scenario": "A student record can associate a name, age, and score with descriptive keys.",
+        "takeaway": "A dictionary stores key-value pairs. Keys are used to look up associated values. Use square brackets when a key is expected to exist, or get() when a missing key should have a default."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "student = {\"name\": \"Mia\", \"age\": 18}\nstudent[\"score\"] = 90\nprint(student.get(\"name\"))",
+        "explanation": "A dictionary stores key-value pairs. Keys are used to look up associated values. Use square brackets when a key is expected to exist, or get() when a missing key should have a default."
+      },
+      "importantPoints": [
+        "Understand the purpose of dictionaries and key-value data before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "interpreter",
+          "definition": "A program that runs Python code."
+        },
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        },
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Dictionaries and key-value data",
+        "instructions": "Write and run a small Python experiment about dictionaries and key-value data. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain dictionaries and key-value data in your own words.",
+        "Why is dictionaries and key-value data useful in a real situation?",
+        "What mistake should a beginner avoid when learning dictionaries and key-value data?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Dictionaries and key-value data beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 12: Dictionaries and key-value data",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l12-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain dictionaries and key-value data in your own words. Include the most important idea a beginner should remember. Write a short Python example about dictionaries and key-value data. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to dictionaries and key-value data. Predict the output of a small Python program you create about dictionaries and key-value data, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where dictionaries and key-value data would be useful. Explain the connection. Test your dictionaries and key-value data example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does dictionaries and key-value data matter? Give two reasons and support each with an example. Describe one likely Python error related to dictionaries and key-value data and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare dictionaries and key-value data with a closely related idea from this course. State one similarity and two differences. Improve your dictionaries and key-value data example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply dictionaries and key-value data but gets confused. Describe the first three things you would check or clarify. Write a short Python example about dictionaries and key-value data. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about dictionaries and key-value data. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about dictionaries and key-value data, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of dictionaries and key-value data. Include your steps, the result, and a short explanation. Test your dictionaries and key-value data example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching dictionaries and key-value data to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to dictionaries and key-value data and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l12-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of dictionaries and key-value data do you understand best, and what part needs more practice? Give a specific next step. Improve your dictionaries and key-value data example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-13",
+      "lessonNumber": 13,
+      "title": "Strings and useful string methods",
+      "description": "Work with text using indexing, slicing, formatting, and common string methods.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain strings and useful string methods in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to strings and useful string methods.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on strings and useful string methods. Work with text using indexing, slicing, formatting, and common string methods. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Processing text",
+        "scenario": "A login form might remove accidental surrounding spaces and compare a normalised username.",
+        "takeaway": "Strings are sequences of characters. Indexing selects one character and slicing selects a range. Methods such as lower(), strip(), and replace() return useful string results; strings themselves are immutable."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "username = \"  MiaK  \"\nclean_name = username.strip().lower()\nprint(clean_name)",
+        "explanation": "Strings are sequences of characters. Indexing selects one character and slicing selects a range. Methods such as lower(), strip(), and replace() return useful string results; strings themselves are immutable."
+      },
+      "importantPoints": [
+        "Understand the purpose of strings and useful string methods before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "variable",
+          "definition": "A name that refers to a value."
+        },
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        },
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Strings and useful string methods",
+        "instructions": "Write and run a small Python experiment about strings and useful string methods. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain strings and useful string methods in your own words.",
+        "Why is strings and useful string methods useful in a real situation?",
+        "What mistake should a beginner avoid when learning strings and useful string methods?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Strings and useful string methods beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 13: Strings and useful string methods",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l13-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain strings and useful string methods in your own words. Include the most important idea a beginner should remember. Write a short Python example about strings and useful string methods. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to strings and useful string methods. Predict the output of a small Python program you create about strings and useful string methods, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where strings and useful string methods would be useful. Explain the connection. Test your strings and useful string methods example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does strings and useful string methods matter? Give two reasons and support each with an example. Describe one likely Python error related to strings and useful string methods and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare strings and useful string methods with a closely related idea from this course. State one similarity and two differences. Improve your strings and useful string methods example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply strings and useful string methods but gets confused. Describe the first three things you would check or clarify. Write a short Python example about strings and useful string methods. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about strings and useful string methods. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about strings and useful string methods, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of strings and useful string methods. Include your steps, the result, and a short explanation. Test your strings and useful string methods example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching strings and useful string methods to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to strings and useful string methods and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l13-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of strings and useful string methods do you understand best, and what part needs more practice? Give a specific next step. Improve your strings and useful string methods example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-14",
+      "lessonNumber": 14,
+      "title": "Debugging and handling errors",
+      "description": "Read tracebacks, identify common mistakes, test assumptions, and handle exceptions.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain debugging and handling errors in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to debugging and handling errors.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on debugging and handling errors. Read tracebacks, identify common mistakes, test assumptions, and handle exceptions. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Finding and handling errors",
+        "scenario": "If a user types letters when a program expects a number, int() can raise ValueError.",
+        "takeaway": "A traceback shows where an error occurred. Syntax errors prevent code from being parsed; runtime exceptions occur while code runs; logic errors produce the wrong result. Small tests and clear variable names help locate problems."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "try:\n    age = int(input(\"Age: \"))\nexcept ValueError:\n    print(\"Please enter a whole number.\")",
+        "explanation": "A traceback shows where an error occurred. Syntax errors prevent code from being parsed; runtime exceptions occur while code runs; logic errors produce the wrong result. Small tests and clear variable names help locate problems."
+      },
+      "importantPoints": [
+        "Understand the purpose of debugging and handling errors before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "data type",
+          "definition": "A category describing what kind of value something is."
+        },
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        },
+        {
+          "term": "condition",
+          "definition": "A test that evaluates to True or False."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Debugging and handling errors",
+        "instructions": "Write and run a small Python experiment about debugging and handling errors. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain debugging and handling errors in your own words.",
+        "Why is debugging and handling errors useful in a real situation?",
+        "What mistake should a beginner avoid when learning debugging and handling errors?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Debugging and handling errors beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 14: Debugging and handling errors",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l14-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain debugging and handling errors in your own words. Include the most important idea a beginner should remember. Write a short Python example about debugging and handling errors. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to debugging and handling errors. Predict the output of a small Python program you create about debugging and handling errors, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where debugging and handling errors would be useful. Explain the connection. Test your debugging and handling errors example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does debugging and handling errors matter? Give two reasons and support each with an example. Describe one likely Python error related to debugging and handling errors and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare debugging and handling errors with a closely related idea from this course. State one similarity and two differences. Improve your debugging and handling errors example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply debugging and handling errors but gets confused. Describe the first three things you would check or clarify. Write a short Python example about debugging and handling errors. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about debugging and handling errors. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about debugging and handling errors, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of debugging and handling errors. Include your steps, the result, and a short explanation. Test your debugging and handling errors example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching debugging and handling errors to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to debugging and handling errors and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l14-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of debugging and handling errors do you understand best, and what part needs more practice? Give a specific next step. Improve your debugging and handling errors example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    },
+    {
+      "id": "python-lesson-15",
+      "lessonNumber": 15,
+      "title": "Build a beginner Python project",
+      "description": "Plan a small program, break it into functions, test it, and improve it step by step.",
+      "estimatedMinutes": 40,
+      "learningObjectives": [
+        "By the end of this lesson, you should be able to explain build a beginner python project in your own words, describe why it matters, interpret the example, and complete the practical activity safely.",
+        "Give one real-world example connected to build a beginner python project.",
+        "Complete the practice activity and explain your decisions."
+      ],
+      "lessonPlan": [
+        {
+          "step": "Preview",
+          "minutes": 5,
+          "instruction": "Read the lesson title and objectives. Write one question you want this lesson to answer."
+        },
+        {
+          "step": "Understand",
+          "minutes": 10,
+          "instruction": "Read the explanation slowly. Pause after each paragraph and restate the idea in your own words."
+        },
+        {
+          "step": "Study the example",
+          "minutes": 10,
+          "instruction": "Follow the example line by line. Predict the result before checking it."
+        },
+        {
+          "step": "Practise",
+          "minutes": 10,
+          "instruction": "Complete the activity. Save your work and note any errors or questions."
+        },
+        {
+          "step": "Review",
+          "minutes": 5,
+          "instruction": "Answer the review questions without copying the explanation."
+        }
+      ],
+      "concepts": [
+        {
+          "heading": "The main idea",
+          "explanation": "This lesson focuses on build a beginner python project. Plan a small program, break it into functions, test it, and improve it step by step. Python code is made from statements and expressions. The interpreter executes those instructions, and the result depends on the values, data types, and order of operations in the program. Read each line carefully and ask: what value exists here, what action happens, and what result should I expect?"
+        },
+        {
+          "heading": "How to learn this topic",
+          "explanation": "Type the example yourself rather than only copying it. Before running it, write down what you think the output will be. Run the program, compare the output with your prediction, and change one value to see what happens. When an error appears, read the final line of the traceback first and then inspect the indicated line."
+        },
+        {
+          "heading": "Common beginner mistake",
+          "explanation": "A common beginner mistake is treating text input as a number automatically, forgetting indentation, or using a variable before assigning a value. Check data types, spelling, punctuation, and indentation. Test with more than one input so you know the program works beyond a single example."
+        }
+      ],
+      "realWorldExample": {
+        "title": "Planning a beginner project",
+        "scenario": "A quiz app can ask questions, check answers, count a score, and display a final result.",
+        "takeaway": "A project becomes easier when its goal is clear and the work is divided into small functions. Build a minimum working version, test it with normal and unusual inputs, then improve it."
+      },
+      "codeExample": {
+        "language": "python",
+        "code": "def ask_question(question, answer):\n    response = input(question + \" \")\n    return response.strip().lower() == answer.lower()\n\nscore = 0\nif ask_question(\"Python files end with what?\", \".py\"):\n    score += 1\nprint(\"Score:\", score)",
+        "explanation": "A project becomes easier when its goal is clear and the work is divided into small functions. Build a minimum working version, test it with normal and unusual inputs, then improve it."
+      },
+      "importantPoints": [
+        "Understand the purpose of build a beginner python project before memorising syntax or terms.",
+        "Work in small steps and check each result.",
+        "Use examples that are safe, relevant, and within the stated project scope.",
+        "Write down confusing parts and revisit them before moving on."
+      ],
+      "vocabulary": [
+        {
+          "term": "expression",
+          "definition": "Code that produces a value."
+        },
+        {
+          "term": "condition",
+          "definition": "A test that evaluates to True or False."
+        },
+        {
+          "term": "loop",
+          "definition": "A structure that repeats instructions."
+        }
+      ],
+      "practiceActivity": {
+        "title": "Practice: Build a beginner Python project",
+        "instructions": "Write and run a small Python experiment about build a beginner python project. Change at least two inputs, record the outputs, and explain why the results changed.",
+        "submissionChecklist": [
+          "My work is saved or documented.",
+          "I can explain the important decisions.",
+          "I tested or reviewed the result.",
+          "I wrote down one question or improvement."
+        ]
+      },
+      "reviewQuestions": [
+        "Explain build a beginner python project in your own words.",
+        "Why is build a beginner python project useful in a real situation?",
+        "What mistake should a beginner avoid when learning build a beginner python project?"
+      ],
+      "resources": [
+        {
+          "label": "Find a beginner video",
+          "type": "youtube-search",
+          "query": "Python Programming Build a beginner Python project beginner tutorial"
+        },
+        {
+          "label": "Official course reference",
+          "url": "https://docs.python.org/3/tutorial/"
+        },
+        {
+          "label": "Additional learning resource",
+          "url": "https://www.freecodecamp.org/learn/scientific-computing-with-python/"
+        }
+      ],
+      "assignment": {
+        "title": "Assignment 15: Build a beginner Python project",
+        "instructions": "Answer every question. Use your own words, include examples, and show your work for practical questions. Save your answers before moving to the next lesson.",
+        "totalQuestions": 10,
+        "questions": [
+          {
+            "id": "python-l15-q01",
+            "number": 1,
+            "type": "understanding",
+            "question": "Explain build a beginner python project in your own words. Include the most important idea a beginner should remember. Write a short Python example about build a beginner python project. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q02",
+            "number": 2,
+            "type": "key_terms",
+            "question": "Identify and define at least three important terms connected to build a beginner python project. Predict the output of a small Python program you create about build a beginner python project, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q03",
+            "number": 3,
+            "type": "real_world",
+            "question": "Describe a realistic everyday situation where build a beginner python project would be useful. Explain the connection. Test your build a beginner python project example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q04",
+            "number": 4,
+            "type": "reasoning",
+            "question": "Why does build a beginner python project matter? Give two reasons and support each with an example. Describe one likely Python error related to build a beginner python project and explain how you would locate and fix it.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q05",
+            "number": 5,
+            "type": "comparison",
+            "question": "Compare build a beginner python project with a closely related idea from this course. State one similarity and two differences. Improve your build a beginner python project example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q06",
+            "number": 6,
+            "type": "scenario",
+            "question": "Read this situation: a beginner is trying to apply build a beginner python project but gets confused. Describe the first three things you would check or clarify. Write a short Python example about build a beginner python project. Add a comment explaining each important line.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q07",
+            "number": 7,
+            "type": "error_analysis",
+            "question": "Describe one common beginner misunderstanding about build a beginner python project. Explain why it is incorrect and how to avoid it. Predict the output of a small Python program you create about build a beginner python project, then run it and compare your prediction.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q08",
+            "number": 8,
+            "type": "practical",
+            "question": "Complete a small practical demonstration of build a beginner python project. Include your steps, the result, and a short explanation. Test your build a beginner python project example with two different inputs, including one unusual input. Record the outputs.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q09",
+            "number": 9,
+            "type": "teach_back",
+            "question": "Imagine you are teaching build a beginner python project to a classmate. Write a short explanation using simple language and one example. Describe one likely Python error related to build a beginner python project and explain how you would locate and fix it.",
+            "marks": 5,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          },
+          {
+            "id": "python-l15-q10",
+            "number": 10,
+            "type": "reflection",
+            "question": "What part of build a beginner python project do you understand best, and what part needs more practice? Give a specific next step. Improve your build a beginner python project example by using clear variable names and readable formatting. Explain one improvement.",
+            "marks": 2,
+            "expectedAnswerGuidance": "Award credit for an accurate explanation, a relevant example, and clear reasoning. For practical tasks, assess the submitted work, safe method, and explanation rather than memorised wording."
+          }
+        ],
+        "gradingGuidance": "Mark for understanding, correctness, clarity, practical evidence, and safe working practices. Accept equivalent correct explanations; do not require identical wording."
+      }
+    }
+  ]
+}
