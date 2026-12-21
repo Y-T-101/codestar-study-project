@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0A0F1C">
+  <meta name="description" content="Explore the CodeStar course curriculum and start learning step by step.">
+  <title>Course Lessons | CodeStar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body data-page="course">
+  <a class="skip-link" href="#coursePageContent">Skip to course lessons</a>
+  <div class="background-blur" aria-hidden="true"></div>
+  <nav aria-label="Main navigation">
+    <div class="nav-container">
+      <a class="logo" href="index.html">CodeStar</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="navLinks">☰ Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html#courses">Courses</a>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-menu-overlay" id="mobileMenuOverlay" aria-hidden="true"></div>
+
+  <main class="inner-page-main">
+    <div class="container" id="coursePageContent" aria-live="polite">
+      <div class="page-panel"><p>Loading course lessons...</p><p>If this message remains, make sure JavaScript is enabled and the <code>js</code> folder is beside this page.</p></div>
+    </div>
+  </main>
+
+<footer class="footer" id="contact">
+  <div class="footer-container">
+
+    <!-- Brand section -->
+    <div class="footer-brand">
+      <h2>Code<span>Star</span></h2>
+
+      <p>
+        Building the next generation of developers,
+        AI specialists, and technology professionals.
+        Learn today. Build tomorrow.
+      </p>
+
+      <div class="footer-socials">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">◎</a>
+        <a href="#" aria-label="GitHub">⌘</a>
+        <a href="#" aria-label="YouTube">▶</a>
+      </div>
+    </div>
+
+    <!-- Quick links -->
+    <div class="footer-links">
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="course.html">Our Courses</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Courses -->
+    <div class="footer-links">
+      <h3>Learning Paths</h3>
+      <a href="course.html">Web Development</a>
+      <a href="course.html">Python Programming</a>
+      <a href="course.html">Artificial Intelligence</a>
+      <a href="course.html">Cybersecurity Basics</a>
+    </div>
+
+  </div>
+
+  <!-- Call to action -->
+  <div class="footer-cta">
+    <div>
+      <h3>Ready to start learning?</h3>
+      <p>Your journey into technology starts here.</p>
+    </div>
+
+    <a href="course.html">Explore Courses →</a>
+  </div>
+
+  <!-- Bottom footer -->
+  <div class="footer-bottom">
+    <p>
+      © <span id="year"></span> CodeStar. All rights reserved.
+    </p>
+
+    <p>Built for the next generation <span>♥</span></p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/course-data-loader.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
